@@ -249,7 +249,7 @@ const MATCHES_DATA = [
     {
         "id": 12,
         "date": "Thu, Dec 3",
-        "time": "10:00 PM",
+        "time": "Result Pending",
         "home": "JUVENTUS +40",
         "away": "CASUAL WRECKS",
         "score": "vs",
