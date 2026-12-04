@@ -213,7 +213,7 @@ const MATCHES_DATA = [
     {
         "id": 9,
         "date": "Thu, Dec 3",
-        "time": "7:00 PM",
+        "time": "Result Pending",
         "home": "STRANGERS UNITED",
         "away": "REAL SAN MIGUELITO",
         "score": "vs",
@@ -225,7 +225,7 @@ const MATCHES_DATA = [
     {
         "id": 10,
         "date": "Thu, Dec 3",
-        "time": "7:00 PM",
+        "time": "Result Pending",
         "home": "TBD +40",
         "away": "OCEAN ALUMNI +40",
         "score": "vs",
@@ -237,7 +237,7 @@ const MATCHES_DATA = [
     {
         "id": 11,
         "date": "Thu, Dec 3",
-        "time": "8:00 PM",
+        "time": "Result Pending",
         "home": "OLD MAN CITY +40",
         "away": "OUT OF SHAPE ALL STARS",
         "score": "vs",
