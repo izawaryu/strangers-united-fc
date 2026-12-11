@@ -96,6 +96,15 @@ const DEFAULT_MEMBERS = [
         "paid": true,
         "note": "Paid via Venmo @RyuIzawa",
         "date": "Nov 15, 2026"
+    },
+    {
+        "id": 1796994582901,
+        "name": "Stephen Vajtay",
+        "whatsapp": "732-357-5410",
+        "position": "Defense",
+        "paid": true,
+        "note": "Paid Venmo",
+        "date": "Dec 11, 2026"
     }
 ];
 
