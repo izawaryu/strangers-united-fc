@@ -309,7 +309,7 @@ const MATCHES_DATA = [
     {
         "id": 17,
         "date": "Thu, Dec 17",
-        "time": "7:00 PM",
+        "time": "Result Pending",
         "home": "OCEAN ALUMNI +40",
         "away": "JUVENTUS +40",
         "score": "vs",
@@ -321,7 +321,7 @@ const MATCHES_DATA = [
     {
         "id": 18,
         "date": "Thu, Dec 17",
-        "time": "7:00 PM",
+        "time": "Result Pending",
         "home": "TBD +40",
         "away": "OLD MAN CITY +40",
         "score": "vs",
