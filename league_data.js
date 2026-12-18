@@ -333,7 +333,7 @@ const MATCHES_DATA = [
     {
         "id": 19,
         "date": "Thu, Dec 17",
-        "time": "9:00 PM",
+        "time": "Result Pending",
         "home": "REAL SAN MIGUELITO",
         "away": "CASUAL WRECKS",
         "score": "vs",
@@ -345,7 +345,7 @@ const MATCHES_DATA = [
     {
         "id": 20,
         "date": "Thu, Dec 17",
-        "time": "10:00 PM",
+        "time": "Result Pending",
         "home": "STRANGERS UNITED",
         "away": "OUT OF SHAPE ALL STARS",
         "score": "vs",
